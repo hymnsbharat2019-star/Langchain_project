@@ -1,0 +1,32 @@
+{
+  "1": {
+    "question": "multiple choice answer",
+    "options": {
+      "A": "option A",
+      "B": "option B",
+      "C": "option C",
+      "D": "option D"
+    },
+    "answer": "correct answer"
+  },
+  "2": {
+    "question": "multiple choice answer",
+    "options": {
+      "A": "option A",
+      "B": "option B",
+      "C": "option C",
+      "D": "option D"
+    },
+    "answer": "correct answer"
+  },
+  "3": {
+    "question": "multiple choice answer",
+    "options": {
+      "A": "option A",
+      "B": "option B",
+      "C": "option C",
+      "D": "option D"
+    },
+    "answer": "correct answer"
+  }
+}

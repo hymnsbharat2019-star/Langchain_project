@@ -1,0 +1,25 @@
+[2025-12-18 08:44:44,257] INFO - MCQGenerator full_chain initialized successfully.
+[2025-12-18 08:44:53,034] INFO - File read successfully
+[2025-12-18 08:44:56,337] INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+[2025-12-18 08:44:56,353] ERROR - Traceback (most recent call last):
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/streamlitAPP.py", line 43, in <module>
+    response = full_chain.invoke({
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/runnables/base.py", line 3143, in invoke
+    input_ = context.run(step.invoke, input_, config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/prompts/base.py", line 217, in invoke
+    return self._call_with_config(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/runnables/base.py", line 2058, in _call_with_config
+    context.run(
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/runnables/config.py", line 433, in call_func_with_variable_args
+    return func(input, **kwargs)  # type: ignore[call-arg]
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/prompts/base.py", line 190, in _format_prompt_with_error_handling
+    inner_input_ = self._validate_input(inner_input)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/prompts/base.py", line 184, in _validate_input
+    raise KeyError(
+KeyError: "Input to PromptTemplate is missing variables {'response_json'}.  Expected: ['quiz', 'response_json'] Received: ['quiz']\nNote: if you intended {response_json} to be part of the string and not a variable, please escape it with double curly braces like: '{{response_json}}'.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/INVALID_PROMPT_INPUT "
+

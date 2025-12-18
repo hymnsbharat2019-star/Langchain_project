@@ -1,0 +1,32 @@
+[2025-12-18 08:34:00,136] INFO - Initialized ChatOpenAI LLM with gpt-3.5-turbo model.
+[2025-12-18 08:34:00,136] INFO - MCQGenator full_chain initialized successfully.
+[2025-12-18 08:34:10,126] ERROR - Traceback (most recent call last):
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/streamlitAPP.py", line 38, in <module>
+    text = read_file(uploaded_file)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/src/mcqgenator/utils.py", line 7, in read_file
+    if(file.name.endwith('.pdf')):
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'endwith'
+
+[2025-12-18 08:36:07,698] ERROR - Traceback (most recent call last):
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/streamlitAPP.py", line 38, in <module>
+    text = read_file(uploaded_file)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/src/mcqgenator/utils.py", line 7, in read_file
+    if(file.name.endwith('.pdf')):
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'endwith'
+
+[2025-12-18 08:36:16,933] ERROR - Traceback (most recent call last):
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/streamlitAPP.py", line 38, in <module>
+    text = read_file(uploaded_file)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/src/mcqgenator/utils.py", line 7, in read_file
+    if(file.name.endwith('.pdf')):
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'endwith'
+
+[2025-12-18 08:39:26,659] INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+[2025-12-18 08:43:17,136] INFO - Retrying request to /chat/completions in 0.486806 seconds
+[2025-12-18 08:43:17,630] INFO - Retrying request to /chat/completions in 0.764141 seconds

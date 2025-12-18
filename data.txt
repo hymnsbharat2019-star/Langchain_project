@@ -1,0 +1,7 @@
+Let's implement this in code,
+
+Initializes an OpenAI LLM instance with temperature 0.7 (controls creativity).
+Defines a prompt template with a variable {topic} to customize input.
+Creates an LLMChain by linking the LLM model and the prompt template.
+Runs the chain with the input "LLM Chains" to generate a short description.
+Prints the generated response from the LLMChain to the console.

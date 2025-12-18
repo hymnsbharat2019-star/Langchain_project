@@ -1,0 +1,11 @@
+[2025-12-18 08:20:25,535] INFO - Initialized ChatOpenAI LLM with gpt-3.5-turbo model.
+[2025-12-18 08:20:25,535] INFO - MCQGenator full_chain initialized successfully.
+[2025-12-18 08:31:35,254] ERROR - An error occurred: Traceback (most recent call last):
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/streamlitAPP.py", line 31, in <module>
+    text = read_file(uploaded_file)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/src/mcqgenator/utils.py", line 7, in read_file
+    if(file.name.endwith('.pdf')):
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'endwith'
+

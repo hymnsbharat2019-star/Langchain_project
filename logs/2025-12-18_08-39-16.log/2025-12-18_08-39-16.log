@@ -1,0 +1,25 @@
+[2025-12-18 08:39:16,544] INFO - MCQGenerator full_chain initialized successfully.
+[2025-12-18 08:39:22,737] INFO - File read successfully
+[2025-12-18 08:39:26,686] ERROR - Traceback (most recent call last):
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/streamlitAPP.py", line 42, in <module>
+    response = full_chain.invoke({
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/runnables/base.py", line 3143, in invoke
+    input_ = context.run(step.invoke, input_, config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/language_models/chat_models.py", line 398, in invoke
+    self.generate_prompt(
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/language_models/chat_models.py", line 1117, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/langchain_core/language_models/chat_models.py", line 957, in generate
+    run_infos.append(RunInfo(run_id=manager.run_id))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hymnsbharat/OpenAi/OpenGenai/env/lib/python3.11/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for RunInfo
+run_id
+  UUID input should be a string, bytes or UUID object [type=uuid_type, input_value=UUID('019b2f6f-01b7-7431-bf48-9ca2fd843dff'), input_type=UUID]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_type
+
